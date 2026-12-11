@@ -561,6 +561,61 @@ body {
   color: var(--navy-muted);
 }
 
+/* Top 5 list */
+.movie-section {
+  background: var(--bg-page);
+}
+
+.top-list {
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.top-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.top-item:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-sm);
+}
+
+.top-num {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--ocean-bright), var(--ocean));
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.top-item h3 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+}
+
+.top-item p {
+  margin: 0;
+  font-size: 0.93rem;
+  color: var(--navy-muted);
+}
+
 /* Footer */
 .site-footer {
   background: var(--navy);
